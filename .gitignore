@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases & uploaded user files
+*.db
+*.sqlite
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Tooling / caches
+.tanstack/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
